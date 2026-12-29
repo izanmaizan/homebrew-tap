@@ -1,6 +1,6 @@
 cask "track-draw" do
-  version "0.2.0"
-  sha256 "59ed1bc62fb3114488d719c6ceb2689b15f63b6b76691abab5cb39fca3d3bb27"
+  version "0.2.1"
+  sha256 "c13258a1dd114025f170e6a2f7f4c673fd4d70a4746ab93c42fbfcec72ccbf12"
 
   url "https://github.com/izanmaizan/track/releases/download/v#{version}/TRACK-v#{version}-macos-universal.zip",
       verified: "github.com/izanmaizan/track/"
